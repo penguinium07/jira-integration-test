@@ -1,0 +1,49 @@
+Скомпилированные бинарники
+.exe
+.exe~
+.dll
+.so
+.dylib
+
+Тестовые бинарники, собираемые через go test -c
+.test
+
+Выходные файлы инструмента покрытия кода
+.out
+
+Файлы рабочих пространств Go (go workspace)
+go.work
+go.work.sum
+
+Папка зависимостей (если не коммитите vendor)
+vendor/
+Папки сборки и вывода
+/bin/
+/build/
+/dist/
+/out/
+
+Директория кэша Delve
+.dlv/
+
+IDE и редакторы
+.idea/
+.vscode/
+.swp
+.swo
+~
+.project
+.settings/
+.classpath
+
+Файлы ОС
+.DS_Store
+Thumbs.db
+
+Логи
+*.log
+logs/
+
+Переменные окружения
+.env
+.env.local
